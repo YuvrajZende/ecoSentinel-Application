@@ -26,6 +26,26 @@
     "plugins": [
       "expo-router",
       [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow EcoSentinel AI to open the camera so you can report environmental issues with photo evidence.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow EcoSentinel AI to select evidence photos from your library."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow EcoSentinel AI to confirm where the reported issue is located.",
+          "locationWhenInUsePermission": "Allow EcoSentinel AI to confirm where the reported issue is located."
+        }
+      ],
+      [
         "expo-splash-screen",
         {
           "backgroundColor": "#208AEF",
